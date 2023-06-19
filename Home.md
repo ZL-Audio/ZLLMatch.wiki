@@ -21,4 +21,4 @@ Welcome to the ZLLMatch wiki! If you have not downloaded ZLLMatch, [download it]
 - `Bound (dB)`: the maximum absolute value of the gain compensation
 - `Target (dB)`: the target loudness (active when `Side` is `Value`)
 - `Gate (dB)`: the threshold of segmentation
-  - when the peak value of an audio buffer is smaller than `Gate (dB)`, a segmentation happens
+  - when the peak value of an audio buffer is smaller than `Gate (dB)`, a segmentation occurs
