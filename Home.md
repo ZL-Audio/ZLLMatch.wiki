@@ -7,8 +7,9 @@ Welcome to the ZLLMatch wiki! If you have not downloaded ZLLMatch, [download it]
   - `Effect`: the plugin applies the gain compensation to main Input. If you turn the automation mode to `Write`, the plugin will write the gain compensation to the `Gain (dB)` envelope
   - `Envelope`: the plugin applies the gain from the `Gain (dB)` envelope
 - `Measurement`: the loudness measurement of the plugin
-  - `RMS`: root-mean-square, the value below `Gate (dB)` will be discarded
+  - `RMS`: root-mean-square
   - `LUFS`: Loudness Unit Full Scale (ITU BS.1770)
+  - `RMS-G`: root-mean-square, the value below `Gate (dB)` will be discarded
 - `Side`
   - `Value`: the plugin will match the loudness of main Input to `Target (dB)`
   - `Aux`: the plugin will match the loudness of main Input to the loudness of aux Input 
@@ -19,6 +20,6 @@ Welcome to the ZLLMatch wiki! If you have not downloaded ZLLMatch, [download it]
 - `Strength (%)`: the percent of the gain compensation
   - for example, if the gain compensation is 5 dB and the `Strength (%)` is 40, the actual gain will be 2 dB
 - `Bound (dB)`: the maximum absolute value of the gain compensation
-- `Target (dB)`: the target loudness (active when `Side` is `Value`)
+- `Target`: the target loudness value (active when `Side` is `Value`)
 - `Gate (dB)`: the threshold of segmentation
   - when the peak value of an audio buffer is smaller than `Gate (dB)`, a segmentation occurs
