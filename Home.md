@@ -11,7 +11,7 @@ Welcome to the ZLLMatch wiki! If you have not downloaded ZLLMatch, [download it]
   - `LUFS`: Loudness Unit Full Scale (ITU BS.1770)
   - `RMS-G`: root-mean-square, the value below `Gate (dB)` will be discarded
 - `Side`
-  - `Value`: the plugin will match the loudness of main Input to `Target (dB)`
+  - `Value`: the plugin will match the loudness of main Input to `Target`
   - `Aux`: the plugin will match the loudness of main Input to the loudness of aux Input 
 - `Period`
   - `Whole`: the plugin will match the loudness of the whole learning period
