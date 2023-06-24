@@ -23,3 +23,20 @@ Welcome to the ZLLMatch wiki! If you have not downloaded ZLLMatch, [download it]
 - `Target`: the target loudness value (active when `Side` is `Value`)
 - `Gate (dB)`: the threshold of segmentation
   - when the peak value of an audio buffer is smaller than `Gate (dB)`, a segmentation occurs
+
+
+# Design
+
+```mermaid
+flowchart LR
+
+B(Monitor)  --> |Loudness| A(Controller)
+
+B1(RMS/LUFS/RMS-G Tracker) --> B
+
+C(Matcher) --> |Gain| A
+
+A --> |Loudness| C
+
+D(Envelope) --> |Gain| A
+```
