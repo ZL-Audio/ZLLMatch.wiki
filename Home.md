@@ -38,5 +38,5 @@ C(Matcher) --> |Gain| A
 
 A --> |Loudness| C
 
-D(Envelope) --> |Gain| A
+D[Envelope] --> |Gain| A
 ```
